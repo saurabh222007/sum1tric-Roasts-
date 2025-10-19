@@ -1,0 +1,14 @@
+
+export interface Question {
+  question: string;
+  options: string[];
+  answer: string;
+}
+
+export type GameState = 
+  | 'uploading'
+  | 'validating_face'
+  | 'quiz'
+  | 'generating_roast'
+  | 'roast_result'
+  | 'error';
